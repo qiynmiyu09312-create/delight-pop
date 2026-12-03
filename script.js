@@ -62,3 +62,24 @@ initYears(); render();
 search.addEventListener("input",render);
 typeFilter.addEventListener("change",render);
 yearFilter.addEventListener("change",render);
+cards.addEventListener("click", function(event) {
+  const img = event.target.closest(".pop-thumb img");
+  if (!img) return;
+
+  const viewer = document.createElement("div");
+  viewer.className = "image-viewer";
+
+  const fullImage = document.createElement("img");
+  fullImage.src = img.src;
+  fullImage.alt = img.alt;
+
+  const close = document.createElement("button");
+  close.className = "image-viewer-close";
+  close.textContent = "×";
+  close.setAttribute("aria-label", "Đóng ảnh");
+
+  viewer.append(fullImage, close);
+  document.body.append(viewer);
+
+  viewer.addEventListener("click", () => viewer.remove());
+});
