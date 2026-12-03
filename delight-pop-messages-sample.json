@@ -1,0 +1,442 @@
+{
+  "title": "DELIGHT POP Archive - Sample",
+  "source": "Ảnh.pdf (3 trang)",
+  "messages": [
+    {
+      "id": "2025-12-17-1708-01",
+      "date": "2025-12-17",
+      "time": "17:08",
+      "sender": "delight",
+      "original": "유니폼 낫밧",
+      "translation": "Đồng phục không tệ. [Chữ cuối hơi khó xác nhận]",
+      "note": "Giữ nguyên cách đọc gần đúng từ ảnh; cần kiểm tra lại."
+    },
+    {
+      "id": "2025-12-17-1708-02",
+      "date": "2025-12-17",
+      "time": "17:08",
+      "sender": "delight",
+      "original": "좋은 듯",
+      "translation": "Có vẻ tốt đấy."
+    },
+    {
+      "id": "2025-12-17-1709-01",
+      "date": "2025-12-17",
+      "time": "17:09",
+      "sender": "delight",
+      "original": "원래보다 다른 재질",
+      "translation": "Chất liệu khác so với trước."
+    },
+    {
+      "id": "2025-12-17-1709-02",
+      "date": "2025-12-17",
+      "time": "17:09",
+      "sender": "delight",
+      "original": "편함",
+      "translation": "Thoải mái."
+    },
+    {
+      "id": "2025-12-17-2103-01",
+      "date": "2025-12-17",
+      "time": "21:03",
+      "sender": "delight",
+      "original": "춥다 감기 조심해라이",
+      "translation": "Lạnh đấy, nhớ cẩn thận kẻo cảm nhé."
+    },
+    {
+      "id": "2025-12-17-2105-01",
+      "date": "2025-12-17",
+      "time": "21:05",
+      "sender": "delight",
+      "original": "나는 이미 걸렸다 나아서 면역 있어",
+      "translation": "Tôi bị rồi, khỏi rồi nên có miễn dịch."
+    },
+    {
+      "id": "2025-12-17-2105-02",
+      "date": "2025-12-17",
+      "time": "21:05",
+      "sender": "delight",
+      "original": "걱정마",
+      "translation": "Đừng lo."
+    },
+    {
+      "id": "2025-12-17-2106-01",
+      "date": "2025-12-17",
+      "time": "21:06",
+      "sender": "delight",
+      "original": "에버랜드가 🤫",
+      "translation": "Everland đó 🤫",
+      "note": "Cụm từ ngắn trong ảnh; bản dịch chỉ mang tính tạm thời."
+    },
+    {
+      "id": "2025-12-17-2107-01",
+      "date": "2025-12-17",
+      "time": "21:07",
+      "sender": "delight",
+      "original": "그때 진짜 동상 걸리는 줄",
+      "translation": "Lúc đó tôi cứ tưởng mình sắp bị tê cóng thật."
+    },
+    {
+      "id": "2025-12-17-2108-01",
+      "date": "2025-12-17",
+      "time": "21:08",
+      "sender": "delight",
+      "original": "싸맨다고 되는 게 아녀",
+      "translation": "Quấn kín người cũng chẳng giải quyết được đâu."
+    },
+    {
+      "id": "2025-12-17-2108-02",
+      "date": "2025-12-17",
+      "time": "21:08",
+      "sender": "delight",
+      "original": "그 날씨는",
+      "translation": "Với thời tiết hôm đó thì…"
+    },
+    {
+      "id": "2025-12-17-2111-01",
+      "date": "2025-12-17",
+      "time": "21:11",
+      "sender": "delight",
+      "original": "인증해",
+      "translation": "Nhớ xác nhận / chứng minh nhé.",
+      "quoted": "맞긴해.... 나는 이제 김치보끔밥 먹을거당",
+      "note": "Đây là câu trả lời trích dẫn; phần quoted được giữ riêng."
+    },
+    {
+      "id": "2025-12-17-2112-01",
+      "date": "2025-12-17",
+      "time": "21:12",
+      "sender": "delight",
+      "original": "3번으로 찍자 ㅎㅎ",
+      "translation": "Chọn đáp án số 3 đi haha.",
+      "quoted": "내일 기말고사 마지막인데 화이팅 한번 해주면 소원이 없다"
+    },
+    {
+      "id": "2025-12-17-2113-01",
+      "date": "2025-12-17",
+      "time": "21:13",
+      "sender": "delight",
+      "original": "모르는 건 3번",
+      "translation": "Không biết thì chọn số 3."
+    },
+    {
+      "id": "2025-12-17-2113-02",
+      "date": "2025-12-17",
+      "time": "21:13",
+      "sender": "delight",
+      "original": "저 사람은 공부 잘하니까 긴장만 풀어주면 되는 거",
+      "translation": "Người đó học giỏi mà, chỉ cần giúp người ta bớt căng thẳng là được."
+    },
+    {
+      "id": "2025-12-17-2113-03",
+      "date": "2025-12-17",
+      "time": "21:13",
+      "sender": "delight",
+      "original": "나중에 성적 인증하세요",
+      "translation": "Sau này nhớ khoe kết quả nhé."
+    },
+    {
+      "id": "2025-12-17-2114-01",
+      "date": "2025-12-17",
+      "time": "21:14",
+      "sender": "delight",
+      "original": "근데 고등학생은 기말 지금 아니잖아",
+      "translation": "Nhưng học sinh cấp ba đâu phải đang thi cuối kỳ lúc này nhỉ?"
+    },
+    {
+      "id": "2025-12-17-2114-02",
+      "date": "2025-12-17",
+      "time": "21:14",
+      "sender": "delight",
+      "original": "대학생인가",
+      "translation": "Là sinh viên đại học à?"
+    },
+    {
+      "id": "2025-12-17-2115-01",
+      "date": "2025-12-17",
+      "time": "21:15",
+      "sender": "delight",
+      "original": "꿀정보 좋다 더 똑똑해졌어 유한증",
+      "translation": "Thông tin hữu ích đấy, tôi thông minh hơn rồi.",
+      "note": "Một phần cuối câu khá khó đọc; cần kiểm tra lại ảnh gốc."
+    },
+    {
+      "id": "2025-12-17-2116-01",
+      "date": "2025-12-17",
+      "time": "21:16",
+      "sender": "delight",
+      "original": "요즘 그게 많이 뜨던데",
+      "translation": "Dạo này cái đó đang nổi lắm thì phải."
+    },
+    {
+      "id": "2025-12-17-2117-01",
+      "date": "2025-12-17",
+      "time": "21:17",
+      "sender": "delight",
+      "original": "일본 프로그램",
+      "translation": "Chương trình Nhật Bản."
+    },
+    {
+      "id": "2025-12-17-2117-02",
+      "date": "2025-12-17",
+      "time": "21:17",
+      "sender": "delight",
+      "original": "🐑아치",
+      "translation": "[Biểu tượng + chữ trong ảnh chưa rõ]",
+      "note": "Không tự đoán cụm từ này."
+    },
+    {
+      "id": "2025-12-17-2117-03",
+      "date": "2025-12-17",
+      "time": "21:17",
+      "sender": "delight",
+      "original": "물론 안 봤어",
+      "translation": "Tất nhiên là tôi chưa xem."
+    },
+    {
+      "id": "2025-12-17-2117-04",
+      "date": "2025-12-17",
+      "time": "21:17",
+      "sender": "delight",
+      "original": "흑백요리사 보자",
+      "translation": "Xem Culinary Class Wars nhé."
+    },
+    {
+      "id": "2025-12-17-2117-05",
+      "date": "2025-12-17",
+      "time": "21:17",
+      "sender": "delight",
+      "original": "스포를 하자면",
+      "translation": "Nếu tiết lộ nội dung thì…"
+    },
+    {
+      "id": "2025-12-17-2118-01",
+      "date": "2025-12-17",
+      "time": "21:18",
+      "sender": "delight",
+      "original": "건우는 근데 예견 200%",
+      "translation": "Nhưng Geonwoo thì dự đoán đúng 200%.",
+      "quoted": "그거 결국 건우처럼 사람 진짜 팔짱같이 생긴애들 나왔지만 건우처럼 알고보면 착한애들만 나옴",
+      "note": "Câu trích dẫn dài trong ảnh có chữ nhỏ; phần trích dẫn chỉ giữ tạm."
+    },
+    {
+      "id": "2025-12-17-2121-01",
+      "date": "2025-12-17",
+      "time": "21:21",
+      "sender": "delight",
+      "original": "근데 메이크업 하면 항상 트러블 나던데 어렵네 ㅣ",
+      "translation": "Nhưng cứ trang điểm là da lại gặp vấn đề, khó thật."
+    },
+    {
+      "id": "2025-12-17-2121-02",
+      "date": "2025-12-17",
+      "time": "21:21",
+      "sender": "delight",
+      "original": "잘 쓰는데",
+      "translation": "Tôi dùng vẫn ổn mà."
+    },
+    {
+      "id": "2025-12-17-2121-03",
+      "date": "2025-12-17",
+      "time": "21:21",
+      "sender": "delight",
+      "original": "나만 그런 게 아녀",
+      "translation": "Không phải chỉ mình tôi bị vậy đâu."
+    },
+    {
+      "id": "2025-12-17-2121-04",
+      "date": "2025-12-17",
+      "time": "21:21",
+      "sender": "delight",
+      "original": "난 오일 쓰면 더 망해",
+      "translation": "Tôi mà dùng dầu thì còn tệ hơn."
+    },
+    {
+      "id": "2025-12-17-2123-01",
+      "date": "2025-12-17",
+      "time": "21:23",
+      "sender": "delight",
+      "original": "내가 쓰는 거 괜찮던데 화장품은",
+      "translation": "Mỹ phẩm tôi dùng thì thấy cũng ổn."
+    },
+    {
+      "id": "2025-12-17-2124-01",
+      "date": "2025-12-17",
+      "time": "21:24",
+      "sender": "delight",
+      "original": "남자 뷰티 유튜브 보고 찾아서 사는 건데",
+      "translation": "Tôi xem YouTube làm đẹp cho nam rồi tìm mua theo."
+    },
+    {
+      "id": "2025-12-17-2124-02",
+      "date": "2025-12-17",
+      "time": "21:24",
+      "sender": "delight",
+      "original": "개좋음",
+      "translation": "Cực kỳ tốt."
+    },
+    {
+      "id": "2025-12-17-2124-03",
+      "date": "2025-12-17",
+      "time": "21:24",
+      "sender": "delight",
+      "original": "클렌징도 좋은데 올리브영꺼",
+      "translation": "Đồ tẩy trang của Olive Young cũng tốt."
+    },
+    {
+      "id": "2025-12-17-2124-04",
+      "date": "2025-12-17",
+      "time": "21:24",
+      "sender": "delight",
+      "original": "피부가 예민하긴 해",
+      "translation": "Da tôi đúng là khá nhạy cảm."
+    },
+    {
+      "id": "2025-12-17-2126-01",
+      "date": "2025-12-17",
+      "time": "21:26",
+      "sender": "delight",
+      "original": "젠지때 피부 지옥 갔다가 피부과 가서 살아났지..",
+      "translation": "Hồi ở Gen.G, da tôi tệ kinh khủng; đi khám da liễu rồi mới hồi phục…"
+    },
+    {
+      "id": "2025-12-17-2221-01",
+      "date": "2025-12-17",
+      "time": "22:21",
+      "sender": "delight",
+      "original": "팬페스트 뭐하지 비상이네",
+      "translation": "Fan Fest thì làm gì đây, nguy rồi."
+    },
+    {
+      "id": "2025-12-18-0004-01",
+      "date": "2025-12-18",
+      "time": "00:04",
+      "sender": "delight",
+      "original": "안 자니 애들아 자자",
+      "translation": "Chưa ngủ à các bạn? Ngủ thôi."
+    },
+    {
+      "id": "2025-12-18-0004-02",
+      "date": "2025-12-18",
+      "time": "00:04",
+      "sender": "delight",
+      "original": "출근 해야지",
+      "translation": "Phải đi làm chứ."
+    },
+    {
+      "id": "2025-12-18-0013-01",
+      "date": "2025-12-18",
+      "time": "00:13",
+      "sender": "delight",
+      "original": "자고 일어나서 일 해야지..",
+      "translation": "Ngủ dậy rồi phải làm việc thôi…"
+    },
+    {
+      "id": "2025-12-18-0014-01",
+      "date": "2025-12-18",
+      "time": "00:14",
+      "sender": "delight",
+      "original": "나도 백수 마렵네",
+      "translation": "Tôi cũng muốn được làm người thất nghiệp quá."
+    },
+    {
+      "id": "2025-12-18-0014-02",
+      "date": "2025-12-18",
+      "time": "00:14",
+      "sender": "delight",
+      "original": "돈 많은",
+      "translation": "Giàu có…"
+    },
+    {
+      "id": "2025-12-18-0014-03",
+      "date": "2025-12-18",
+      "time": "00:14",
+      "sender": "delight",
+      "original": "복권 투자 가야하나",
+      "translation": "Có nên đầu tư vào vé số không nhỉ?"
+    },
+    {
+      "id": "2025-12-18-0015-01",
+      "date": "2025-12-18",
+      "time": "00:15",
+      "sender": "delight",
+      "original": "일단 16번 뽑 온다",
+      "translation": "Trước tiên, tôi sẽ chọn số 16.",
+      "note": "Cách viết trong ảnh hơi lạ; giữ bản gốc để đối chiếu."
+    },
+    {
+      "id": "2025-12-18-0015-02",
+      "date": "2025-12-18",
+      "time": "00:15",
+      "sender": "delight",
+      "original": "하나 넣어봐",
+      "translation": "Thử cho một cái vào xem."
+    },
+    {
+      "id": "2025-12-18-1403-01",
+      "date": "2025-12-18",
+      "time": "14:03",
+      "sender": "delight",
+      "original": "아침은 항상 힘드네",
+      "translation": "Buổi sáng lúc nào cũng mệt mỏi."
+    },
+    {
+      "id": "2025-12-18-1404-01",
+      "date": "2025-12-18",
+      "time": "14:04",
+      "sender": "delight",
+      "original": "아아 원샷 해야겠네",
+      "translation": "Phải uống cạn một hơi Americano đá thôi."
+    },
+    {
+      "id": "2025-12-18-1404-02",
+      "date": "2025-12-18",
+      "time": "14:04",
+      "sender": "delight",
+      "original": "퇴근 새벽 4시",
+      "translation": "Tan làm lúc 4 giờ sáng.",
+      "quoted": "그때의 아침 = 오후2시 (부럽다)",
+      "note": "Tin nhắn trả lời trích dẫn."
+    },
+    {
+      "id": "2025-12-18-1405-01",
+      "date": "2025-12-18",
+      "time": "14:05",
+      "sender": "delight",
+      "original": "나는 사람은 보상 심리가 있어서 꼭 유튜브 보거나 웹툰 봐야해",
+      "translation": "Con người có tâm lý muốn tự thưởng, nên nhất định phải xem YouTube hoặc webtoon."
+    },
+    {
+      "id": "2025-12-18-1405-02",
+      "date": "2025-12-18",
+      "time": "14:05",
+      "sender": "delight",
+      "original": "새벽5~6시 잔다",
+      "translation": "Tôi ngủ lúc 5–6 giờ sáng."
+    },
+    {
+      "id": "2025-12-18-1406-01",
+      "date": "2025-12-18",
+      "time": "14:06",
+      "sender": "delight",
+      "original": "많이 좋아진 것 원래 7시에 잤으니",
+      "translation": "Đã khá hơn nhiều rồi, trước đây tôi ngủ lúc 7 giờ cơ."
+    },
+    {
+      "id": "2025-12-18-1406-02",
+      "date": "2025-12-18",
+      "time": "14:06",
+      "sender": "delight",
+      "original": "늦어서 이제 빨리 자는 편",
+      "translation": "Vì muộn quá nên giờ tôi thuộc kiểu đi ngủ sớm hơn."
+    },
+    {
+      "id": "2025-12-18-1406-03",
+      "date": "2025-12-18",
+      "time": "14:06",
+      "sender": "delight",
+      "original": "그츄",
+      "translation": "Đúng vậy."
+    }
+  ]
+}
