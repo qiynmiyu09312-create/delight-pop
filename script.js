@@ -22,12 +22,20 @@ function initYears(){
 function render(){
   const q = search.value.trim().toLowerCase();
   const type = typeFilter.value, year = yearFilter.value;
+
+  const activeAlbum =
+    document.querySelector(".album-tab.active")?.dataset.category || "all";
+
   const filtered = POPS.filter(p => {
     const haystack = [p.title,p.description,p.date,p.type].join(" ").toLowerCase();
-    return (!q || haystack.includes(q)) && (type==="all" || p.type===type) &&
-      (year==="all" || (p.date||"").startsWith(year));
-  }).sort((a,b)=>(b.date||"").localeCompare(a.date||""));
 
+    const matchSearch = !q || haystack.includes(q);
+    const matchType = type === "all" || p.type === type;
+    const matchYear = year === "all" || (p.date || "").startsWith(year);
+    const matchAlbum = activeAlbum === "all" || (p.category || "all") === activeAlbum;
+
+    return matchSearch && matchType && matchYear && matchAlbum;
+  }).sort((a,b)=>(b.date||"").localeCompare(a.date||""));
   cards.innerHTML = "";
   filtered.forEach(p => {
     const article = document.createElement("article");
