@@ -91,3 +91,84 @@ cards.addEventListener("click", function(event) {
 
   viewer.addEventListener("click", () => viewer.remove());
 });
+
+/* =================================
+   DELIGHT POP - MESSAGE ARCHIVE
+================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+  const searchInput = document.getElementById("message-search");
+  const yearFilter = document.getElementById("message-year");
+  const messageList = document.getElementById("message-list");
+  const countLabel = document.getElementById("message-count");
+
+  if (!searchInput || !yearFilter || !messageList || !countLabel) {
+    return;
+  }
+
+  const messages = Array.from(
+    messageList.querySelectorAll(".message-card")
+  );
+
+  // Tự động lấy năm từ ngày tin nhắn
+  const years = [...new Set(
+    messages.map(card => {
+      const date = card.querySelector(".message-date span");
+      return date?.textContent.trim().slice(0, 4);
+    }).filter(Boolean)
+  )].sort((a, b) => b - a);
+
+  years.forEach(year => {
+    const option = document.createElement("option");
+    option.value = year;
+    option.textContent = year;
+    yearFilter.appendChild(option);
+  });
+
+  function filterMessages() {
+    const keyword = searchInput.value
+      .toLowerCase()
+      .trim();
+
+    const selectedYear = yearFilter.value;
+    let visibleCount = 0;
+
+    messages.forEach(card => {
+      const content = card.textContent.toLowerCase();
+      const date = card.querySelector(".message-date span")
+        ?.textContent.trim();
+
+      const matchesKeyword = content.includes(keyword);
+      const matchesYear =
+        selectedYear === "all" ||
+        date?.startsWith(selectedYear);
+
+      const visible = matchesKeyword && matchesYear;
+
+      card.style.display = visible ? "" : "none";
+
+      if (visible) visibleCount++;
+    });
+
+    countLabel.textContent =
+      `ĐANG HIỂN THỊ ${visibleCount} TIN NHẮN`;
+
+    let emptyMessage = messageList.querySelector(".no-messages");
+
+    if (visibleCount === 0) {
+      if (!emptyMessage) {
+        emptyMessage = document.createElement("p");
+        emptyMessage.className = "no-messages";
+        emptyMessage.textContent = "Không tìm thấy tin nhắn nào.";
+        messageList.appendChild(emptyMessage);
+      }
+    } else if (emptyMessage) {
+      emptyMessage.remove();
+    }
+  }
+
+  searchInput.addEventListener("input", filterMessages);
+  yearFilter.addEventListener("change", filterMessages);
+
+  filterMessages();
+});
