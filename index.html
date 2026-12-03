@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11111a">
+  <meta name="description" content="DELIGHT POP — kho lưu trữ POP của Delight.">
+  <title>DELIGHT POP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">D</span><span>DELIGHT <b>POP</b><small>POP ARCHIVE</small></span></a>
+    <a class="top-link" href="#about">ABOUT</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A FAN-MADE ARCHIVE</p>
+        <h1>DELIGHT<br><span>POP ARCHIVE</span></h1>
+        <p class="intro">Lưu giữ những khoảnh khắc, hình ảnh và video của Delight.</p>
+        <a class="primary-btn" href="#archive">KHÁM PHÁ KHO LƯU TRỮ <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Trang trí đồ họa">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-letter">D<span>!</span></div>
+        <div class="hero-tag">SUPPORT<br>YOUR<br>DELIGHT</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Thống kê">
+      <div><strong id="total-count">0</strong><span>POSTS</span></div>
+      <div><strong>2026</strong><span>ARCHIVE YEAR</span></div>
+      <div><strong>∞</strong><span>MEMORIES</span></div>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>POP ARCHIVE<span>.</span></h2></div>
+        <p class="section-note">Tìm kiếm và khám phá các bài đăng đã lưu.</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Tìm theo tiêu đề, ngày, nội dung..."></label>
+        <select id="type-filter" aria-label="Lọc loại bài đăng">
+          <option value="all">Tất cả nội dung</option>
+          <option value="image">Hình ảnh</option>
+          <option value="video">Video</option>
+          <option value="post">Bài đăng</option>
+        </select>
+        <select id="year-filter" aria-label="Lọc năm"><option value="all">Tất cả năm</option></select>
+      </div>
+
+      <div class="archive-meta"><span id="result-label">ĐANG HIỂN THỊ 0 BÀI ĐĂNG</span><span>DELIGHT COLLECTION</span></div>
+      <div class="cards" id="cards"></div>
+      <div class="empty-state" id="empty" hidden>Chưa tìm thấy POP phù hợp.</div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">ABOUT THIS PROJECT</p>
+      <h2>Một nơi để lưu giữ<br><span>những điều đáng nhớ.</span></h2>
+      <p>DELIGHT POP là dự án fan-made, được tạo ra để sắp xếp và lưu trữ các nội dung công khai liên quan đến Delight. Bản quyền hình ảnh và nội dung thuộc về chủ sở hữu tương ứng.</p>
+    </section>
+  </main>
+
+  <footer><span>© 2026 DELIGHT POP</span><span>MADE WITH ♡ FOR DELIGHT</span></footer>
+  <script src="pops.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
