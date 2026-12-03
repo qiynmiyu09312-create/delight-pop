@@ -1,0 +1,10 @@
+const pops = [
+  {
+    title: "Delight First POP",
+    date: "2026-12-03",
+    type: "image",
+    description: "First collection of Delight.",
+    image: "",
+    link: ""
+  }
+];
